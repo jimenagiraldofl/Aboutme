@@ -48,7 +48,7 @@ I work at the intersection of **experimental microbiology** and **bioinformatics
 ![MLST](https://img.shields.io/badge/MLST-1D9E75?style=flat-square)
 ![AMRFinder](https://img.shields.io/badge/AMRFinder-D85A30?style=flat-square)
 ![Prokka](https://img.shields.io/badge/Prokka-7F77DD?style=flat-square)
-![FastQC](https://img.shields.io/badge/FastQC-BA7517?style=flat-square)
+![Panaroo](https://img.shields.io/badge/Panaroo-BA7517?style=flat-square)
 ![SPAdes](https://img.shields.io/badge/SPAdes-639922?style=flat-square)
 
 **Wet Lab**
