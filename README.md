@@ -55,7 +55,7 @@ I work at the intersection of **experimental microbiology** and **bioinformatics
 
 ![Microbiology](https://img.shields.io/badge/Microbiology-1D9E75?style=flat-square)
 ![DNA Extraction](https://img.shields.io/badge/DNA_Extraction-D4537E?style=flat-square)
-![Antimicrobial_Susceptibility_Testing](https://img.shields.io/badge/AST-D85A30?style=flat-square)
+![Antimicrobial_Susceptibility_Testing](https://img.shields.io/badge/Antimicrobial_Susceptibility_Testing-D85A30?style=flat-square)
 
 ---
 
