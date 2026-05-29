@@ -28,8 +28,8 @@ I work at the intersection of **experimental microbiology** and **bioinformatics
 ![Bacterial Genomics](https://img.shields.io/badge/Bacterial_Genomics-teal?style=flat-square&color=1D9E75&labelColor=0F6E56)
 ![Genomics](https://img.shields.io/badge/Genomics-blue?style=flat-square&color=378ADD&labelColor=185FA5)
 ![Pangenomics](https://img.shields.io/badge/Transcriptomics-purple?style=flat-square&color=7F77DD&labelColor=534AB7)
-![Genomic Surveillance](https://img.shields.io/badge/Metagenomics-green?style=flat-square&color=639922&labelColor=3B6D11)
-![Comparative genomics](https://img.shields.io/badge/Proteomics-amber?style=flat-square&color=BA7517&labelColor=854F0B)
+![Genomic Surveillance](https://img.shields.io/badge/Genomic_Surveillance-green?style=flat-square&color=639922&labelColor=3B6D11)
+![Comparative genomics](https://img.shields.io/badge/Comparative_genomics-amber?style=flat-square&color=BA7517&labelColor=854F0B)
 
 
 ---
